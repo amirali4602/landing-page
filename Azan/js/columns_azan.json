@@ -1,0 +1,40 @@
+[
+  {
+    "name": "date",
+    "title": "<h2>تاریخ و روز هفته</h2>",
+    "type": "object",
+    "formatter": "getPersianDate",
+    "breakpoints": "xs sm"
+  },
+  {
+    "name": "azan_sobh",
+    "title": "<h2> اذان صبح</h2>",
+    "breakpoints": "xs sm"
+  },
+  {
+    "name": "tolu_aftab",
+    "title": "<h3> طلوع خورشید</h3>",
+    "breakpoints": "xs sm"
+  },
+
+  {
+    "name": "azan_zohr",
+    "title": "<h2> اذان ظهر</h2>",
+    "breakpoints": "xs sm"
+  },
+  {
+    "name": "ghorub_aftab",
+    "title": "<h3> غروب خورشید</h3>",
+    "breakpoints": "xs sm"
+  },
+  {
+    "name": "azan_maghreb",
+    "title": "<h2> اذان مغرب</h2>",
+    "breakpoints": "xs sm"
+  },
+  {
+    "name": "nimeshab",
+    "title": "<h3> نیمه شب شرعی</h3>",
+    "breakpoints": "xs sm"
+  }
+]

@@ -1,0 +1,117 @@
+/**---- Variable Css ----**/
+:root {
+    --main: #607d8b;
+    --white: #fcfcfc;
+    --text: #0f1314;
+    --linear-gradiant: linear-gradient(-45deg, #ffac4a 0%, var(--main) 100%);
+    --shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    --bg-color: #262936;
+    --bg-color-hover: #000000;
+}
+
+/* Main Css*/
+/* body{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    height:100vh;
+    padding:15px;
+} */
+.card {
+    position: relative;
+    width: 170px;
+    height: 246px;
+    background: var(--bg-color);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+
+
+.card .imgBox {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    z-index: 1;
+}
+
+/*
+.card .imgBox img {
+    max-width: 100%;
+    
+    transition: .5s;
+}
+
+.card:hover .imgBox img {
+    max-width: 50%;
+      
+}
+*/
+.card .contentBox {
+    position: relative;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 2;
+}
+
+.card .contentBox h3 {
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card .contentBox .price {
+    font-size: 1.1em;
+    color: white;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.card:hover {
+    background: var(--bg-color-hover);
+}
+
+.mouse {
+    height: 130px;
+    width: auto;
+}
+
+.mySwiper {
+    margin: 2em 0;
+}
+
+.swiper-pagination {
+    position: initial !important;
+}
+
+.saleOff {
+    position: absolute;
+    font-size: 1em;
+    font-weight: 700;
+    width: 100%;
+    color: #393939;
+    background-color: #efc623;
+    box-shadow: 0 1px 3px -1px #000;
+    border-radius: 5px;
+    text-align: center;
+    transform: rotate(45deg) translate(30%, -70%);
+    top: 0;
+    z-index: 1;
+}
+@media screen and (max-width:680px) {
+
+    div.swiper-button-next,
+    div.swiper-button-prev {
+        display: none;
+    }
+}

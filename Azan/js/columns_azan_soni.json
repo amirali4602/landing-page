@@ -1,0 +1,38 @@
+[
+  {
+    "name": "date_for",
+    "title": "<h2>تاریخ </h2>",
+    "breakpoints": "xs sm"
+  },
+  {
+    "name": "fajr",
+    "title": "<h3> فجر</h3>",
+    "breakpoints": "xs sm"
+  },
+
+  {
+    "name": "shurooq",
+    "title": "<h2> شوروق</h2>",
+    "breakpoints": "xs sm"
+  },
+  {
+    "name": "dhuhr",
+    "title": "<h2> ظهر</h2>",
+    "breakpoints": "xs sm"
+  },
+  {
+    "name": "asr",
+    "title": "<h3> عصر</h3>",
+    "breakpoints": "xs sm"
+  },
+  {
+    "name": "maghrib",
+    "title": "<h2> مغرب</h2>",
+    "breakpoints": "xs sm"
+  },
+  {
+    "name": "isha",
+    "title": "<h3> ایشا</h3>",
+    "breakpoints": "xs sm"
+  }
+]

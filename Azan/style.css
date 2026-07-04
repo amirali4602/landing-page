@@ -1,0 +1,1058 @@
+/*
+ * Project_Name: Weather
+ * Author: AEnima
+ * Email: sammhdypr@gmail.com
+ */
+footer {
+  display: block;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  background: transparent;
+  text-decoration: none;
+  color: #77c0ff;
+}
+
+a:focus {
+  outline: thin dotted;
+}
+
+a:hover,
+a:active {
+  outline: 0;
+}
+
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+h2,
+h3 {
+  font-size: 1.17em;
+  margin: 1em 0;
+  color: aqua;
+}
+.AZ h2,
+.AZ h3 {
+  text-align: center;
+}
+strong {
+  font-weight: bold;
+}
+
+small {
+  font-size: 80%;
+}
+
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sup {
+  top: -0.5em;
+}
+
+img {
+  border: 0;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+body {
+  color: #bfc1c8;
+  font-family: "Roboto", "Open Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.5;
+  background: #1e202b;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  margin: 0;
+  line-height: normal;
+}
+
+ul.menu {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #009ad8;
+}
+
+p {
+  margin-top: 0;
+}
+
+.button {
+  border: none;
+  background: #009ad8;
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: white;
+}
+
+.container {
+  margin-right: auto;
+  margin-left: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-family: "Koodak", sans-serif;
+  font-size: 1.2em;
+}
+
+.container:after {
+  content: " ";
+  clear: both;
+  display: block;
+  overflow: hidden;
+  height: 0;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    width: 1200px;
+  }
+}
+
+.site-header {
+  padding: 1em 0;
+  position: fixed;
+  width: 100%;
+  background: #1e202bad;
+  z-index: 10;
+}
+
+.site-content {
+  background-image: url(https://yuzmart.com/UserFiles/yuzmart/Files/land/Azan/img/Rasht-d.jpg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+
+.site-header .branding {
+  float: left;
+}
+
+.site-header .branding .logo,
+.site-header .branding .logo-type {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.site-header .branding .logo {
+  margin-right: 10px;
+}
+
+.site-header .branding .site-title {
+  margin-bottom: 5px;
+  font-size: 16px;
+  font-size: 1.1428571429em;
+  color: white;
+}
+
+.site-header .branding .site-description {
+  font-size: 10px;
+  font-size: 1.2em;
+  display: block;
+  color: #bfc1c8;
+}
+
+.main-navigation {
+  float: right;
+  padding: 1em 0px;
+}
+
+.main-navigation .menu {
+  vertical-align: middle;
+}
+
+.main-navigation .menu {
+  list-style: none;
+  display: inline-block;
+  font-size: 16px;
+  font-family: "Koodak", sans-serif;
+}
+
+.main-navigation .menu:after {
+  content: " ";
+  clear: both;
+  display: block;
+  overflow: hidden;
+  height: 0;
+}
+
+@media screen and (max-width: 1200px) {
+  .main-navigation .menu {
+    display: none;
+  }
+}
+
+.main-navigation .menu .menu-item {
+  float: left;
+  margin-left: 10px;
+}
+
+.main-navigation .menu .menu-item a {
+  padding: 5px 25px;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  color: white;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+  font-weight: 400;
+}
+
+.main-navigation .menu .menu-item.current-menu-item a,
+.main-navigation .menu .menu-item:hover a {
+  border-color: #009ad8;
+  color: #009ad8;
+}
+
+.hero {
+  background-size: cover;
+  padding-top: 10em;
+}
+
+.forecast-container {
+  width: 100%;
+  background: #323544;
+  display: table;
+  table-layout: fixed;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 30px 0;
+}
+
+.forecast-container .forecast {
+  display: table-cell;
+  vertical-align: top;
+}
+
+.forecast-container .forecast:nth-child(even) {
+  background-color: #262936;
+}
+
+@media screen and (max-width: 990px) {
+  .forecast-container .forecast {
+    display: block;
+    width: 32.6667%;
+    float: right;
+  }
+}
+
+.forecast-container .forecast.today {
+  width: 300px;
+}
+
+.forecast-container .forecast.today .forecast-header:after {
+  content: " ";
+  clear: both;
+  display: block;
+  overflow: hidden;
+  height: 0;
+}
+
+.forecast-container .forecast.today .forecast-header .day {
+  float: left;
+}
+
+.forecast-container .forecast.today .forecast-header .date {
+  float: right;
+}
+
+.forecast-container .forecast.today .forecast-content {
+  text-align: right;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding: 0 10px 10px 0;
+}
+
+.forecast-container .forecast.today .location {
+  font-size: 18px;
+  font-size: 2.3em;
+  font-weight: 400;
+  font-family: "Koodak", sans-serif;
+}
+
+.forecast-container .forecast.today .degree .num,
+.forecast-container .forecast.today .degree .forecast-icon {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.forecast-container .forecast.today .degree .num {
+  font-size: 90px;
+  font-size: 6.4285714286rem;
+  margin-right: 0;
+}
+
+.forecast-container .forecast.today span img {
+  vertical-align: middle;
+}
+
+@media screen and (max-width: 990px) {
+  .forecast-container .forecast.today {
+    display: block;
+    width: 100%;
+  }
+}
+
+.forecast-container .forecast .forecast-header {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  text-align: center;
+  font-weight: 400;
+}
+
+.forecast-container .forecast .forecast-icon {
+  height: 50px;
+}
+
+.forecast-container .forecast .forecast-content {
+  padding: 50px 20px 10px;
+  text-align: center;
+}
+
+.forecast-container .forecast .forecast-content .forecast-icon {
+  margin-bottom: 20px;
+}
+
+.forecast-container .forecast .forecast-content .degree {
+  font-size: 24px;
+  font-size: 1.7142857143em;
+  color: white;
+  font-weight: 700;
+}
+div.today.forecast > div.forecast-content > div.degree {
+  display: flex;
+  flex-wrap: nowrap;
+  align-content: center;
+  align-items: baseline;
+}
+.forecast-container .forecast .forecast-content small {
+  font-size: 16px;
+  font-size: 1.1428571429em;
+}
+
+.fullwidth-block {
+  padding: 0;
+}
+
+.site-footer {
+  background: #262936;
+  padding: 10px 0;
+}
+
+.baran h1,
+.baran h2,
+.baran h3 {
+  color: aqua;
+}
+.site-footer h1,
+.site-footer h2,
+.site-footer h3 {
+  color: aqua;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: normal;
+}
+
+@media screen and (max-width: 500px) {
+  div.hero h1 {
+    font-size: 1em;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  div.hero h1 {
+    font-size: 0.8em;
+  }
+}
+
+#nav-container {
+  position: fixed;
+  height: 100vh;
+  width: 100%;
+  pointer-events: none;
+  top: 0;
+  left: 0;
+}
+
+#nav-container .bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 70px);
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.3s;
+  background: #0000;
+}
+
+#nav-container * {
+  visibility: visible;
+}
+
+.button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 1;
+  -webkit-appearance: none;
+  border: 0;
+  background: transparent;
+  border-radius: 0;
+  height: 70px;
+  width: 30px;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+.icon-bar {
+  display: block;
+  width: 27px;
+  height: 3px;
+  background: #aaa;
+  transition: 0.3s;
+}
+
+.icon-bar + .icon-bar {
+  margin-top: 5px;
+}
+
+#nav-content {
+  margin-top: 90px;
+  padding: 20px;
+  width: 90%;
+  max-width: 300px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: calc(100% - 70px);
+  color: black;
+  font-family: "Koodak", sans-serif;
+  background: #ffffff;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  transform: translateX(100%);
+  transition: transform 0.3s;
+  will-change: transform;
+  contain: paint;
+}
+
+#nav-content ul {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+#nav-content li a {
+  padding: 10px 5px;
+  display: block;
+  text-transform: uppercase;
+  transition: color 0.1s;
+}
+
+#nav-content li a:hover {
+  color: #4951eb;
+}
+#nav-container:focus-within .button {
+  pointer-events: none;
+}
+#nav-container:focus-within .icon-bar:nth-of-type(1) {
+  transform: translate3d(0, 8px, 0) rotate(45deg);
+}
+#nav-container:focus-within .icon-bar:nth-of-type(2) {
+  opacity: 0;
+}
+#nav-container:focus-within .icon-bar:nth-of-type(3) {
+  transform: translate3d(0, -8px, 0) rotate(-45deg);
+}
+
+#nav-container:focus-within #nav-content {
+  transform: none;
+}
+
+a,
+a:visited,
+a:focus,
+a:active,
+a:link {
+  text-decoration: none;
+  outline: 0;
+}
+
+a {
+  color: #52afff;
+  transition: 0.2s ease-in-out;
+}
+
+ul.menu {
+  padding: 0;
+  list-style: none;
+}
+
+@media screen and (min-width: 1200px) {
+  #nav-container > div.button {
+    display: none;
+  }
+}
+
+/**---- Variable Css ----**/
+:root {
+  --main: #607d8b;
+  --white: #fcfcfc;
+  --text: #0f1314;
+  --linear-gradiant: linear-gradient(-45deg, #ffac4a 0%, var(--main) 100%);
+  --shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --bg-color: #262936;
+  --bg-color-hover: #000000;
+}
+
+/* Main Css*/
+div.hero > div.container {
+  background-color: #262936f0;
+  border-color: #009ad8;
+  color: #009ad8;
+  padding: 15px 0px;
+  border-radius: 25px;
+}
+h1.forecast {
+  text-align: center;
+}
+.card {
+  position: relative;
+  width: 170px;
+  height: 246px;
+  background: var(--bg-color);
+  border-radius: 20px;
+  overflow: hidden;
+}
+div.today.forecast > div.forecast-content > span {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0 3em;
+}
+div.today.forecast > div.forecast-content > span > div {
+  text-align: center;
+  margin: 0 5px;
+}
+span.price:nth-child(2) {
+  text-decoration: line-through;
+  color: #c0c2c5 !important;
+}
+div:not(:first-child) > div.forecast-content span {
+  font-size: 0.5em;
+}
+.card .imgBox {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 20px;
+  z-index: 1;
+}
+.celsius-today {
+  font-size: 0.5em;
+  float: right;
+}
+.celsius {
+  font-size: 0.5em;
+}
+.card .contentBox {
+  position: relative;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  z-index: 2;
+}
+
+.card .contentBox h3 {
+  font-size: 18px;
+  color: white;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card .contentBox .price {
+  font-size: 1.1em;
+  color: white;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.card:hover {
+  background: var(--bg-color-hover);
+}
+
+.mouse {
+  height: 130px;
+  width: auto;
+}
+
+.mySwiper {
+  margin: 2em 0;
+}
+
+.swiper-pagination {
+  position: initial !important;
+}
+
+.saleOff {
+  position: absolute;
+  font-size: 1em;
+  font-weight: 700;
+  width: 100%;
+  color: #393939;
+  background-color: #efc623;
+  box-shadow: 0 1px 3px -1px #000;
+  border-radius: 5px;
+  text-align: center;
+  transform: rotate(45deg) translate(30%, -70%);
+  top: 0;
+  z-index: 1;
+}
+.site-footer span,
+.baran span {
+  color: #f1c40f;
+}
+.baran {
+  background-color: #262936;
+  border-color: #009ad8;
+  padding: 15px;
+  margin-bottom: 5em;
+  color: white;
+  font-size: large;
+  border-radius: 25px;
+}
+footer > main > h2 {
+  text-align: justify;
+}
+div.container.baran > div {
+  text-align: center;
+}
+div.container.baran > div > img {
+  width: 100%;
+  height: auto;
+  max-width: 600px;
+}
+.AZ {
+  display: table;
+  border-radius: 10px;
+  background: #2d2f3d;
+}
+.AZ > thead {
+  direction: ltr;
+}
+.AZ > thead > tr.footable-header > th,
+.AZ > tbody > tr > td {
+  text-align: center;
+}
+.AZ > tbody {
+  color: white;
+}
+.forecast-table {
+  margin: 2em 0;
+}
+.footable.table-striped > tbody > tr:nth-child(odd),
+.footable-details.table-striped > tbody > tr:nth-child(odd) {
+  background-color: #1e202b !important;
+}
+table > tbody > tr > td > span.footable-toggle {
+  display: none;
+}
+@media screen and (max-width: 680px) {
+  div.swiper-button-next,
+  div.swiper-button-prev {
+    display: none;
+  }
+  .site-content {
+    background-image: url(https://yuzmart.com/UserFiles/yuzmart/Files/land/Azan/img/Rasht.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: top;
+  }
+}
+table.footable-details > tbody > tr > th:nth-child(1) {
+  width: 40% !important;
+}
+tbody > tr > td > table > tbody > tr:nth-child(1),
+.footable-details.table-striped > tbody > tr:nth-child(1) {
+  background-color: #673ab7 !important;
+}
+tbody > tr > td > table > tbody > tr:nth-child(1) h3,
+.footable-details.table-striped > tbody > tr:nth-child(1) h3,
+tbody > tr > td > table > tbody > tr:nth-child(1) h2,
+.footable-details.table-striped > tbody > tr:nth-child(1) h2 {
+  color: #fff !important;
+}
+.site-footer span,
+.baran span {
+  color: #f1c40f;
+}
+.date-border {
+  color: #ffffff;
+  margin: 7px 0;
+  padding: 5px;
+  border-top: 4px double #9f7ae0;
+  border-bottom: 4px double #9f7ae0;
+  text-align: center;
+}
+
+.azan {
+  display: flex;
+  flex-direction: column;
+}
+
+.azan-tolow {
+  display: flex;
+  color: #ace0ce;
+  font-size: 1.6em;
+  justify-content: space-evenly;
+}
+
+.timer {
+  display: block;
+  background: #252525;
+  border-bottom: #cbcbcb 0.12vw solid;
+  border-top: #ececec 4px double;
+  float: right;
+  height: 6vw;
+  width: 50%;
+  border-radius: 0vw;
+  font-size: 1.2em;
+  margin: 1.2vw 25% 0 25%;
+  padding: 1vw 0 0vw 0;
+  color: #ffffff;
+  text-align: center;
+}
+
+.azan > ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin: 0;
+}
+.date-border h2 {
+  color: white;
+}
+.azan > ul > li {
+  margin: 0 10px;
+}
+@media screen and (max-width: 700px) {
+  .azan {
+    font-size: 18px;
+  }
+
+  .azan > ul {
+    justify-content: space-around;
+    background: #252525;
+    border-bottom: #cbcbcb 0.12vw solid;
+    border-top: #ececec 4px double;
+    float: right;
+    width: 70%;
+    border-radius: 0vw;
+    margin: 1.2vw 15% 0 15%;
+    padding: 1vw 0 0vw 0;
+    color: #ffffff;
+    text-align: center;
+    font-size: 18px;
+    height: 3em;
+    margin-top: 1em;
+  }
+
+  .azan-tolow {
+    flex-direction: column;
+  }
+  .timer {
+    font-size: 18px;
+    height: 3em;
+    margin-top: 1em;
+  }
+}
+
+/*! CSS Used fontfaces */
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fCRc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+    U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fABc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fCBc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+1F00-1FFF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fBxc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+0370-03FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fCxc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1,
+    U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fChc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fBBc4.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu72xKOzY.woff2)
+    format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+    U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu5mxKOzY.woff2)
+    format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu7mxKOzY.woff2)
+    format("woff2");
+  unicode-range: U+1F00-1FFF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu4WxKOzY.woff2)
+    format("woff2");
+  unicode-range: U+0370-03FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu7WxKOzY.woff2)
+    format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1,
+    U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu7GxKOzY.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu4mxK.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfCRc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+    U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfABc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfCBc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+1F00-1FFF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBxc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+0370-03FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfCxc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1,
+    U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfChc4EsA.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBBc4.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Koodak";
+  font-style: normal;
+  font-weight: 400;
+  src: local("Koodak"),
+    url("/UserFiles/yuzmart/Files/land/weather/fonts/koodak.woff")
+      format("woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Glyphicons Halflings";
+  src: url(https://static.yuzmart.com/Areas/Theme1/Fonts/glyphicons-halflings-regular.eot)
+      format("embedded-opentype"),
+    url(https://static.yuzmart.com/Areas/Theme1/Fonts/glyphicons-halflings-regular.svg)
+      format("svg"),
+    url(https://static.yuzmart.com/Areas/Theme1/Fonts/glyphicons-halflings-regular.ttf)
+      format("truetype"),
+    url(https://static.yuzmart.com/Areas/Theme1/Fonts/glyphicons-halflings-regular.woff)
+      format("woff");
+}
+
+@font-face {
+  font-family: FontAwesome;
+  src: url(https://static.yuzmart.com/Areas/Theme1/Fonts/fontawesome-webfont.eot)
+      format("embedded-opentype"),
+    url(https://static.yuzmart.com/Areas/Theme1/Fonts/fontawesome-webfont.svg)
+      format("svg"),
+    url(https://static.yuzmart.com/Areas/Theme1/Fonts/fontawesome-webfont.ttf)
+      format("truetype"),
+    url(https://static.yuzmart.com/Areas/Theme1/Fonts/fontawesome-webfont.woff)
+      format("woff"),
+    url(https://static.yuzmart.com/Areas/Theme1/Fonts/FontAwesome.otf)
+      format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
